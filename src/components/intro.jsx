@@ -70,14 +70,16 @@ function Introduction() {
                             I am a 3<sup>rd</sup> year Biomedical Engineering student at the University of Waterloo
                         </h4>
                     </div>
-                    <p className="text-base my-4 lg:mt-0">
-                        My goal is to contribute to innovative projects that positively impact healthcare. I’m
-                        particularly interested in areas such as medical device design, biomanufacturing, and
-                        clinical engineering. Whether it’s creating cutting-edge diagnostic tools or improving
-                        patient care, I’m ready to dive in.<br />I also have a passion for full stack development,
-                        exploring technologies like Python, Java, HTML/CSS, and JavaScript frameworks. I enjoy
-                        building web applications, handling databases, and ensuring seamless user experiences
-                        from front-end to back-end.
+                    <p className="text-base my-4 lg:mt-0 mt-4 space-y-5">
+                        <p>
+                            I have a strong interest in medical device design, clinical engineering, and human-centered technology. My work blends engineering, biology, and software, whether I'm building assistive devices, designing embedded systems, or developing full-stack applications.
+                        </p>
+                        <p>
+                            I enjoy solving real-world problems through a mix of hardware prototyping, signal processing, and software development. I've built tools ranging from EMG-controlled rehabilitation devices to AI-powered web applications, and I'm always exploring new technologies to expand my capabilities.
+                        </p>
+                        <p>
+                            Beyond engineering, I value clear communication, teamwork, and user-focused design. I'm eager to contribute to innovative projects in biomedical engineering, robotics, or full-stack development, and to continue learning through hands-on, impactful work.
+                        </p>
                     </p>
                 </div>
                 <div className="flex flex-row mt-4 lg:mt-0 w-full">
