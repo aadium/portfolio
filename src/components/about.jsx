@@ -28,7 +28,7 @@ export default function About() {
                         <div className="flex items-center justify-center p-4 rounded-lg bg-gray-900/50 border border-gray-700/50">
                             <img 
                                 className="max-w-full h-auto object-contain"
-                                src="https://go-skill-icons.vercel.app/api/icons?i=flutter,react,next,nodejs,express,spring,tailwind,tensorflow" 
+                                src="https://go-skill-icons.vercel.app/api/icons?i=flutter,react,next,nodejs,express,spring,tailwind,tensorflow,pytorch" 
                                 alt="Frameworks"
                             />
                         </div>
