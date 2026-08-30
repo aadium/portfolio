@@ -2,9 +2,9 @@
   {
     "id": "6",
     "title": "Dynamic Material Passport Developer",
-    "company": "University of Waterloo Faculty of Engineering",
-    "startDate": "2026-05-01",
-    "endDate": "2026-08-31",
+    "company": "UWaterloo Faculty of Engineering",
+    "startDate": "2026-05-10",
+    "endDate": "2026-08-21",
     "jobWebsite": "https://uwaterloo.ca/engineering/",
     "skills": ["Node.js", "Express", "PostgreSQL", "Python", "ifcopenshell", "REST API", "IoT Integration", "ISO 19650"],
     "bulletPoints": [
@@ -18,10 +18,10 @@
     "id": "5",
     "title": "Full-stack Dev Team Lead",
     "company": "Rhetoricon",
-    "startDate": "2026-01-01",
-    "endDate": "2026-04-30",
+    "startDate": "2026-01-05",
+    "endDate": "2026-04-16",
     "jobWebsite": "https://rhetoricon.uwaterloo.ca",
-    "skills": ["Go", "React.js", "PostgreSQL", "PyTorch", "Docker", "Docker-Compose", "CNN"],
+    "skills": ["Go", "React.js", "PostgreSQL", "Pocketbase", "PyTorch", "Docker", "Docker-Compose", "CNN"],
     "bulletPoints": [
       "Acted as lead maintainer for a multi-modal research platform, supervising codebase integrity and managing high-availability deployment pipelines for staging and production environments.",
       "Engineered a scalable full-stack architecture using Go (Golang) and React.js to support a crowdsourced research platform, facilitating secure authentication and real-time entry for 5K+ rhetorical instances and 20K+ annotations stored in PostgreSQL.",
