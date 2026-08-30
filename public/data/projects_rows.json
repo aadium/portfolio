@@ -11,7 +11,7 @@
   },
   {
     "name": "Intellinbox",
-    "category": "Web Application",
+    "category": "Full-Stack Platform",
     "description": "An intelligent email assistant that automatically categorizes incoming messages, extracts actionable insights, and generates contextual reply drafts.",
     "impact": "Reduces inbox clutter and streamlines email management for enhanced productivity.",
     "id": "2",
@@ -20,35 +20,45 @@
     "linkType": "Repository"
   },
   {
+    "name": "3D Point Cloud Generator",
+    "category": "Computer Vision",
+    "description": "A sequential Structure from Motion (SfM) pipeline that calibrates cameras, extracts SIFT features, and applies iterative PnP solving to reconstruct 3D point clouds from 2D image sets.",
+    "impact": "Facilitates 3D modeling and visualization from simple 2D images.",
+    "id": "3",
+    "link": "https://github.com/aadium/image-to-3d-pointcloud",
+    "techStack": ["Python", "OpenCV", "Numpy", "Open3D"],
+    "linkType": "Repository"
+  },
+  {
     "name": "PulseGrip",
-    "category": "Full-Stack Development",
+    "category": "Full-Stack Platform",
     "description": "A rehabilitation tool combining EMG sensors with an interactive dashboard and Unity-based games to help stroke patients regain finger mobility.",
     "impact": "Assists stroke patients in their recovery process by providing a fun and engaging way to practice fine motor skills.",
-    "achievement": "Won in Hack the North 2024.",
-    "id": "3",
+    "achievement": "Hack the North Winner",
+    "id": "4",
     "link": "https://devpost.com/software/pulsegrip",
-    "techStack": ["React JS", "Node JS", "Unity", "Arduino", "EMG Circuitry"],
+    "techStack": ["React JS", "Node JS", "Unity", "Arduino", "EMG"],
     "linkType": "Submission"
+  },
+  {
+    "name": "Flash Brain",
+    "category": "Full-Stack Platform",
+    "description": "An AI-powered tool that generates flashcards from user content and PDFs to streamline studying.",
+    "impact": "Automates learning workflows for students and educators.",
+    "id": "5",
+    "link": "https://flash-brain.vercel.app/",
+    "techStack": ["Next.js", "TypeScript", "OpenRouter (Llama 3.1)", "MongoDB"],
+    "linkType": "Website"
   },
   {
     "name": "EMG-controlled Steering Wheel",
     "category": "Embedded Systems",
     "description": "A steering wheel controlled by EMG signals, designed to assist double-arm amputees in driving.",
     "impact": "Provides a practical solution for double-arm amputees to regain driving capabilities.",
-    "id": "4",
-    "link": "https://lbiwfynxcgjkaxaoirql.supabase.co/storage/v1/object/public/documents/261%20Report.pdf?t=2024-10-02T14%3A53%3A16.344Z",
-    "techStack": ["Arduino", "EMG Circuitry"],
-    "linkType": "Report"
-  },
-  {
-    "name": "Flash Brain",
-    "category": "Web Application",
-    "description": "An AI-powered tool that generates flashcards from user content and PDFs to streamline studying.",
-    "impact": "Automates learning workflows for students and educators.",
     "id": "6",
-    "link": "https://flash-brain.vercel.app/",
-    "techStack": ["Next.js", "TypeScript", "OpenRouter (Llama 3.1)", "MongoDB"],
-    "linkType": "Website"
+    "link": "https://lbiwfynxcgjkaxaoirql.supabase.co/storage/v1/object/public/documents/261%20Report.pdf?t=2024-10-02T14%3A53%3A16.344Z",
+    "techStack": ["Arduino", "EMG"],
+    "linkType": "Report"
   },
   {
     "name": "Autonomous Robot",

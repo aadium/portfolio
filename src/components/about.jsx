@@ -37,7 +37,7 @@ export default function About() {
                         <div className="flex items-center justify-center p-4 rounded-lg bg-gray-900/50 border border-gray-700/50">
                             <img 
                                 className="max-w-full h-auto object-contain"
-                                src="https://go-skill-icons.vercel.app/api/icons?i=mysql,postgres,supabase,mongodb,firebase,dynamodb" 
+                                src="https://go-skill-icons.vercel.app/api/icons?i=sqlite,mysql,postgres,supabase,mongodb,graphql,firebase,dynamodb,pocketbase,docker" 
                                 alt="Databases"
                             />
                         </div>
@@ -46,7 +46,7 @@ export default function About() {
                         <div className="flex items-center justify-center p-4 rounded-lg bg-gray-900/50 border border-gray-700/50">
                             <img 
                                 className="max-w-full h-auto object-contain"
-                                src="https://go-skill-icons.vercel.app/api/icons?i=aws,azure,gcp,vercel,netlify" 
+                                src="https://go-skill-icons.vercel.app/api/icons?i=aws,azure,gcp,vercel,netlify,ubuntu,windows" 
                                 alt="Cloud Tools"
                             />
                         </div>

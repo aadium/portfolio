@@ -1,52 +1,104 @@
 [
   {
+    "id": "7",
+    "title": "Dynamic Material Passport Developer",
+    "company": "University of Waterloo Faculty of Engineering",
+    "startDate": "2026-05-01",
+    "endDate": "2026-08-31",
+    "jobWebsite": "https://uwaterloo.ca/engineering/",
+    "skills": ["Node.js", "Express", "PostgreSQL", "Python", "ifcopenshell", "REST API", "IoT Integration", "ISO 19650"],
+    "bulletPoints": [
+      "Engineered a session-authenticated full-stack platform using Node.js, Express, and PostgreSQL to manage project-scoped material passport records, RBAC, and immutable audit logs.",
+      "Developed automated data ingestion pipelines using Python (ifcopenshell) to parse and autofill material passport records directly from IFC models, EPDs, Excel sheets, and PDF documentation.",
+      "Integrated local REST/JSON API pipelines to query IoT sensors on demand, capturing room-level CO2, TVOC, and particulate metrics while guaranteeing 100% local data sovereignty.",
+      "Aligned data governance models with bSDD and ISO 19650 operational standards (AIM), establishing semantic property definitions and strict occupant privacy controls with zero PII exposure."
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Full-stack Dev Team Lead",
+    "company": "Rhetoricon",
+    "startDate": "2026-01-01",
+    "endDate": "2026-04-30",
+    "jobWebsite": "https://rhetoricon.uwaterloo.ca",
+    "skills": ["Go", "React.js", "PostgreSQL", "PyTorch", "Docker", "Docker-Compose", "CNN"],
+    "bulletPoints": [
+      "Acted as lead maintainer for a multi-modal research platform, supervising codebase integrity and managing high-availability deployment pipelines for staging and production environments.",
+      "Engineered a scalable full-stack architecture using Go (Golang) and React.js to support a crowdsourced research platform, facilitating secure authentication and real-time entry for 5K+ rhetorical instances and 20K+ annotations stored in PostgreSQL.",
+      "Developed and optimized a PyTorch CNN utilizing a dual-channel architecture to detect rhetorical figures by integrating semantic text and phonetic input features, achieving 0.53 mAP@50 and reducing loss to 0.21.",
+      "Orchestrated containerized microservices using Docker and Docker-Compose, optimizing database migration workflows and ensuring 100% parity between local development and production environments."
+    ]
+  },
+  {
     "id": "5",
     "title": "Technical Lead",
     "company": "EMGbility",
-    "description": "I developed a wearable assistive glove that uses EMG signals to restore finger mobility in individuals with motor impairments. Over the course of the work term, I led hardware development, designed and tested mechanical systems including a compact servo-driven powertrain, and developed custom EMG signal processing circuitry integrated with microcontroller-based motor control.\nI collaborated with clinicians, occupational therapists, and mentors to validate usability and refine our product direction. This feedback led to a strategic pivot toward occupational therapy as our primary market. I also designed our first PCB layout to transition from breadboard prototyping to production-ready hardware, and managed interdisciplinary collaboration across engineering, healthcare, and business domains.\nThis role strengthened my skills in embedded systems, rapid prototyping, and venture planning. I created pitch decks, presented to investors and clinical experts, and documented weekly progress through sprint plans and stakeholder feedback logs. The experience deepened my understanding of user-centered design and taught me how to balance technical development with strategic decision-making.",
-    "jobWebsite": "https://emgbility.netlify.app",
-    "skills": ["Arduino", "SolidWorks", "Autodesk Fusion 360", "Circuitry", "Embedded Systems", "PCB Design", "Prototyping"],
     "startDate": "2025-05-06",
-    "endDate": "2025-08-22"
+    "endDate": "2025-08-22",
+    "jobWebsite": "https://emgbility.netlify.app",
+    "skills": ["Arduino", "Embedded Systems", "PCB Design", "Circuitry", "SolidWorks", "Autodesk Fusion 360", "Prototyping"],
+    "bulletPoints": [
+      "Engineered a wearable assistive glove utilizing EMG signal processing and custom microcontroller-based motor control to restore finger mobility.",
+      "Designed and prototyped a compact servo-driven powertrain and developed custom sEMG signal processing circuitry, transitioning hardware from breadboard to production PCB layout.",
+      "Collaborated with clinicians and occupational therapists to conduct usability testing, driving a strategic pivot toward the occupational therapy market.",
+      "Managed interdisciplinary sprints, authored investor pitch decks, and presented technical updates to clinical advisors and venture mentors."
+    ]
   },
   {
     "id": "4",
     "title": "First Year Engineering Tutor",
     "company": "University of Waterloo",
-    "description": "I tutored the BME 121 (Digital Computation) and BME 101L (Visual Communication) courses at the university. I facilitated problem-solving sessions and graded assignments and exams for a cohort of 75 students while providing feedback to course instructors on student progress, thus improving engagement. Through these activities I was able to create a supportive learning environment that encouraged students to actively participate and seek help when needed, ultimately enhancing their understanding of the course material.\nIn addition to my tutoring responsibilities I reinforced my communication and interpersonal skills by interacting with students from diverse backgrounds. This experience allowed me to develop a deeper understanding of different learning styles and adapt my teaching methods accordingly. My attention to detail was crucial in accurately grading assignments and exams ensuring that students received fair and constructive feedback. By collaborating with the course instructors and graduate teaching assistants, I was able to provide valuable insights into student performance and suggest areas for improvement in the curriculum.\nThis role also helped me hone my organizational skills as I managed multiple tasks simultaneously, such as preparing for tutoring sessions, grading, and providing feedback. My strong programming and debugging skills in C++ were essential in assisting students with their coding assignments and troubleshooting errors. This hands-on experience not only solidified my knowledge of C++ but also enhanced my ability to explain complex concepts in a clear and concise manner, making the learning process more accessible for students.",
-    "jobWebsite": "https://uwaterloo.ca/",
-    "skills": ["C++", "SolidWorks"],
     "startDate": "2024-08-26",
-    "endDate": "2024-12-20"
+    "endDate": "2024-12-20",
+    "jobWebsite": "https://uwaterloo.ca/",
+    "skills": ["C++", "SolidWorks", "Technical Instruction"],
+    "bulletPoints": [
+      "Instructed and mentored a cohort of 75 biomedical engineering students in C++ programming (BME 121) and visual communication (BME 101L).",
+      "Facilitated weekly live coding sessions and debugging workshops, simplifying complex algorithmic concepts and object-oriented design patterns.",
+      "Graded assignments and exams with detailed, constructive feedback, while collaborating with course professors to improve curriculum delivery based on student performance metrics."
+    ]
   },
   {
     "id": "3",
     "title": "Full Stack Developer Intern",
     "company": "PlayTheory Labs",
-    "description": "I developed and implemented various enhancements across our data processing and backend architecture, leveraging Python and innovative technologies to drive efficiency and improve user experience. I spearheaded enhancements to our data-collection scripts using cutting-edge techniques such as Large Language Models (LLMs) and Named Entity Recognition (NER), alongside asynchronous functions and multithreading. This initiative resulted in a remarkable 50% reduction in data processing times, while the creation of a validation tool concurrently elevated data accuracy by an impressive 30%.\nI conceptualized and developed an internally utilized data validation tool tailored specifically for our data analysts. Leveraging the versatile MERN stack, I crafted a robust and user-friendly no-code solution to streamline the data validation processes. I also reworked the frontend of webapps built using React JS, leveraging tailwind to use pre-defined customizable classes.\nI augmented product accessibility by developing browser extensions using ReactJS. These extensions provided users with limited yet complementary access to select features, amplifying usability and accommodating diverse user preferences.",
-    "jobWebsite": "https://playtheory.xyz/",
-    "skills": ["Python", "JavaScript", "Node JS", "React JS", "AWS (Lambda, EC2, S3, EventBridge)", "Stripe"],
     "startDate": "2023-12-20",
-    "endDate": "2024-04-20"
+    "endDate": "2024-04-20",
+    "jobWebsite": "https://playtheory.xyz/",
+    "skills": ["Python", "JavaScript", "React.js", "Node.js", "AWS (Lambda, EC2, S3)", "Tailwind CSS", "Stripe API"],
+    "bulletPoints": [
+      "Optimized data collection pipelines using asynchronous Python, multithreading, and LLM-based Named Entity Recognition (NER), slashing data processing time by 50%.",
+      "Architected a custom MERN-stack data validation tool for internal analysts, boosting data accuracy by 30%.",
+      "Redesigned web application frontends with React.js and Tailwind CSS, improving responsiveness and user engagement.",
+      "Developed lightweight React.js browser extensions to grant users freemium access to platform features."
+    ]
   },
   {
     "id": "2",
     "title": "Software Developer",
     "company": "Escape",
-    "description": "I developed a social media application that empowered users to seamlessly share their schedules, create engaging posts, and meticulously plan out events. The post creation feature provided a creative outlet while facilitating engagement through likes, comments, and shares. Moreover, the event planning functionality facilitated the organization of gatherings and meet-ups, allowing users to set event details, send invitations, and efficiently manage RSVPs.\nI used Dart in conjunction with the Flutter framework to develop the frontend. Flutter is a versatile open-source framework that allowed the creation of a consistent user interface across both Android and iOS platforms. Using Flutter Riverpod, a state management library that enhanced data handling, maintained application-wide consistency, and upheld a reliable user experience.\nI used AWS AppSync, a managed GraphQL API service for the backend. Velocity Template Language (VTL) was employed to develop the mapping templates. JavaScript-based AWS Lambda functions handled server-side logic, performing tasks like processing user-generated content, sending notifications, and transforming data.\nAWS DynamoDB was used as the database. The schema allowed the efficient storage of user profiles, posts, schedules, events, and related data. DynamoDB's seamless integration with AWS AppSync ensured data retrieval and storage were highly optimized and synchronized with the GraphQL API.",
-    "jobWebsite": "https://www.esc-ape.ca/",
-    "skills": ["Dart", "JavaScript", "VTL", "Flutter", "AWS (AppSync, Lambda)"],
     "startDate": "2023-06-01",
-    "endDate": "2023-08-18"
+    "endDate": "2023-08-18",
+    "jobWebsite": "https://www.esc-ape.ca/",
+    "skills": ["Dart", "Flutter", "Flutter Riverpod", "JavaScript", "AWS AppSync", "AWS Lambda", "DynamoDB", "VTL"],
+    "bulletPoints": [
+      "Developed a cross-platform social calendar application using Flutter and Dart, supporting real-time event planning, RSVPs, and social feeds.",
+      "Implemented application-wide state management using Flutter Riverpod to ensure predictable data flow across iOS and Android.",
+      "Architected a serverless GraphQL backend on AWS AppSync using DynamoDB schemas, VTL mapping templates, and Node.js AWS Lambda triggers for real-time notifications."
+    ]
   },
   {
     "id": "1",
     "title": "Computer Vision Engineer",
     "company": "Autogenbot LLP",
-    "description": "I designed and implemented a robot computer vision program using Python, which significantly enhanced the accuracy of yield estimation in agricultural fields by being able to detect, count, and diagnose various fruits, resulting in a remarkable 20% improvement compared to traditional area-based estimation methods.\nI initially implemented the YOLOv3 model and later upgraded to YOLOv5. The model demonstrated outstanding performance with a precision of 86.3% and a mean Average Precision (mAP) of 86.5%. This ensured highly reliable identification of different fruits in the field.\nI conducted extensive testing on different hardware platforms, starting with a Raspberry Pi and later transitioning to a Snapdragon 845 based robot. The optimization efforts focused on reducing CPU usage, resulting in a notable 40% increase in frame rate and a 5°C decrease in CPU temperature. This enhanced efficiency allowed the robot to operate more effectively in various environmental conditions.",
-    "jobWebsite": "https://air-bots.in/",
-    "skills": ["Python", "ROS (Raspberry Pi)", "Darknet (YOLOv3)", "Ultralytics (YOLOv5)"],
     "startDate": "2023-04-29",
-    "endDate": "2023-08-18"
+    "endDate": "2023-08-18",
+    "jobWebsite": "https://air-bots.in/",
+    "skills": ["Python", "YOLOv5", "OpenCV", "ROS", "Raspberry Pi", "Embedded Vision"],
+    "bulletPoints": [
+      "Developed a real-time agricultural computer vision pipeline for automated fruit detection, yield estimation, and disease diagnosis, outperforming traditional estimation methods by 20%.",
+      "Trained and deployed object detection models (YOLOv3 / YOLOv5), achieving 86.3% precision and 86.5% mAP on field datasets.",
+      "Optimized model inference on edge robotics platforms (Snapdragon 845 / Raspberry Pi), increasing video frame rate by 40% while reducing CPU operating temperatures by 5°C."
+    ]
   }
 ]

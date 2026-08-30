@@ -67,7 +67,7 @@ function Introduction() {
                     <div>
                         <h1 className="font-bold text-gray-800 text-3xl">Hi, I am Aadi Umrani</h1>
                         <h4 className="font-semibold text-lg my-2 text-rose-600 lg:mt-6">
-                            I am a 3<sup>rd</sup> year Biomedical Engineering student at the University of Waterloo
+                            I am a 4<sup>th</sup> year Biomedical Engineering student at the University of Waterloo
                         </h4>
                     </div>
                     <p className="text-base my-4 lg:mt-0 mt-4 space-y-5">
@@ -83,7 +83,7 @@ function Introduction() {
                     </p>
                 </div>
                 <div className="flex flex-row mt-4 lg:mt-0 w-full">
-                    <p className="text-base text-white uppercase tracking-wide font-semibold mt-2 hover:cursor-pointer bg-rose-600 px-6 py-4 w-4/6 border-t-2 border-rose-600 text-center"
+                    <p className="text-base text-white uppercase tracking-wide font-semibold mt-2 hover:cursor-pointer bg-rose-600 hover:bg-rose-700 px-6 py-4 w-4/6 border-t-2 border-x-2 border-t-rose-600 border-x-transparent hover:border-x-rose-600 text-center transition"
                         onClick={
                             () => {
                                 window.location.href = "/#chat";
@@ -91,7 +91,7 @@ function Introduction() {
                         }>
                         Hire Me
                     </p>
-                    <p className="text-base text-white uppercase tracking-wide font-semibold mt-2 hover:cursor-pointer bg-gray-800 px-6 py-4 w-4/5 border-t-2 border-rose-600 text-center"
+                    <p className="text-base text-white uppercase tracking-wide font-semibold mt-2 hover:cursor-pointer bg-gray-800 hover:bg-gray-700 px-6 py-4 w-4/5 border-t-2 border-rose-600 text-center transition"
                         onClick={
                             () => {
                                 window.location.href = "/#about";

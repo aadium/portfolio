@@ -94,9 +94,11 @@ function Jobs() {
                             {job.company}
                         </button>
 
-                        <div className="text-base text-gray-700">
-                            <p dangerouslySetInnerHTML={{ __html: replaceNewlines(job.description) }} />
-                        </div>
+                        <ul className="list-disc list-outside ml-5 space-y-1.5 text-sm text-gray-600 my-4">
+                            {job.bulletPoints.map((point, i) => (
+                            <li key={i}>{point}</li>
+                            ))}
+                        </ul>
 
                         <hr className="border border-rose-100" />
 
