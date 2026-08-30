@@ -6,7 +6,7 @@
     "impact": "Helps clinicians make faster, more accurate assessments.",
     "id": "1",
     "link": "https://github.com/aadium/brain-tumor-box",
-    "techStack": ["Python", "Numpy", "OpenCV"],
+    "techStack": ["Python", "Numpy", "OpenCV", "PyTorch", "Faster R-CNN", "ResNet-50"],
     "linkType": "Repository"
   },
   {
@@ -67,7 +67,7 @@
     "impact": "Demonstrates robotics, perception, and autonomous navigation capabilities.",
     "id": "8",
     "link": "https://github.com/TMMC-challenge-20/tmmc_fleet_control_challenge",
-    "techStack": ["Python", "ROS", "Ultralytics (YOLOv5)"],
+    "techStack": ["Python", "ROS", "YOLOv5"],
     "linkType": "Repository"
   },
   {
