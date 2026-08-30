@@ -1,6 +1,6 @@
 [
   {
-    "id": "7",
+    "id": "6",
     "title": "Dynamic Material Passport Developer",
     "company": "University of Waterloo Faculty of Engineering",
     "startDate": "2026-05-01",
@@ -15,7 +15,7 @@
     ]
   },
   {
-    "id": "6",
+    "id": "5",
     "title": "Full-stack Dev Team Lead",
     "company": "Rhetoricon",
     "startDate": "2026-01-01",
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "id": "5",
+    "id": "4",
     "title": "Technical Lead",
     "company": "EMGbility",
     "startDate": "2025-05-06",
@@ -45,7 +45,7 @@
     ]
   },
   {
-    "id": "4",
+    "id": "3",
     "title": "First Year Engineering Tutor",
     "company": "University of Waterloo",
     "startDate": "2024-08-26",
@@ -59,7 +59,7 @@
     ]
   },
   {
-    "id": "3",
+    "id": "2",
     "title": "Full Stack Developer Intern",
     "company": "PlayTheory Labs",
     "startDate": "2023-12-20",
@@ -74,7 +74,7 @@
     ]
   },
   {
-    "id": "2",
+    "id": "1",
     "title": "Software Developer",
     "company": "Escape",
     "startDate": "2023-06-01",
@@ -85,20 +85,6 @@
       "Developed a cross-platform social calendar application using Flutter and Dart, supporting real-time event planning, RSVPs, and social feeds.",
       "Implemented application-wide state management using Flutter Riverpod to ensure predictable data flow across iOS and Android.",
       "Architected a serverless GraphQL backend on AWS AppSync using DynamoDB schemas, VTL mapping templates, and Node.js AWS Lambda triggers for real-time notifications."
-    ]
-  },
-  {
-    "id": "1",
-    "title": "Computer Vision Engineer",
-    "company": "Autogenbot LLP",
-    "startDate": "2023-04-29",
-    "endDate": "2023-08-18",
-    "jobWebsite": "https://air-bots.in/",
-    "skills": ["Python", "YOLOv5", "OpenCV", "ROS", "Raspberry Pi", "Embedded Vision"],
-    "bulletPoints": [
-      "Developed a real-time agricultural computer vision pipeline for automated fruit detection, yield estimation, and disease diagnosis, outperforming traditional estimation methods by 20%.",
-      "Trained and deployed object detection models (YOLOv3 / YOLOv5), achieving 86.3% precision and 86.5% mAP on field datasets.",
-      "Optimized model inference on edge robotics platforms (Snapdragon 845 / Raspberry Pi), increasing video frame rate by 40% while reducing CPU operating temperatures by 5°C."
     ]
   }
 ]
