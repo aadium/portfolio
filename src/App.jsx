@@ -8,38 +8,25 @@ import Chat from "./components/chat.jsx";
 
 export default function App() {
     return (
-        <div className="bg-gray-100">
+        <div className="site">
             <Header />
-
-            {/* Hero / Introduction */}
-            <section className="pt-16 flex w-full items-center justify-center px-4 py-16">
-                <Introduction />
-            </section>
-
-            {/* About */}
-            <a name="about" />
-            <section className="flex w-full items-center justify-center px-4 py-16">
-                <About />
-            </section>
-
-            {/* Experience */}
-            <a name="jobs" />
-            <section className="flex w-full items-center justify-center px-4 py-16">
-                <Jobs />
-            </section>
-
-            {/* Projects */}
-            <a name="projects" />
-            <section className="flex w-full flex-col items-center justify-center px-4 py-16">
-                <Projects />
-            </section>
-
-            {/* Contact */}
-            <a name="chat" />
-            <section className="flex w-full items-center justify-center px-4 py-16">
-                <Chat />
-            </section>
-            
+            <main className="site-main">
+                <section className="page-section" id="home">
+                    <Introduction />
+                </section>
+                <section className="page-section" id="about">
+                    <About />
+                </section>
+                <section className="page-section" id="jobs">
+                    <Jobs />
+                </section>
+                <section className="page-section projects-section" id="projects">
+                    <Projects />
+                </section>
+                <section className="page-section" id="chat">
+                    <Chat />
+                </section>
+            </main>
             <Footer />
         </div>
     );
